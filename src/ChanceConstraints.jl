@@ -1,5 +1,5 @@
 module ChanceConstraints
-    using MvNormalCDF, Random, Distributions, SpecialFunctions, LinearAlgebra
+    using MvNormalCDF, Random, SpecialFunctions, LinearAlgebra
     
     import Reexport
     Reexport.@reexport using JuMP
