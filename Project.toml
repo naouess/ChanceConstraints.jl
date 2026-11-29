@@ -1,6 +1,6 @@
 name = "ChanceConstraints"
 uuid = "507959cc-378a-41b5-a287-a6d7388b6dc3"
-version = "1.0.0-DEV"
+version = "0.1.0"
 authors = ["Nesrine Ouanes"]
 
 [deps]
