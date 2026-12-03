@@ -1,7 +1,7 @@
 # Chance Constraints
 
 [![Build Status](https://github.com/naouess/ChanceConstraints.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/naouess/ChanceConstraints.jl/actions/workflows/CI.yml?query=branch%3Amain)
-[![Coverage](https://codecov.io/gh/naouess/ChanceConstraints/branch/main/graph/badge.svg)](https://codecov.io/gh/naouess/ChanceConstraints)
+[![Coverage](https://codecov.io/gh/naouess/ChanceConstraints.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/naouess/ChanceConstraints.jl)
 
 This library computes joint Gaussian probability functions $\mathbb{P}(A\xi \le h(x))$ and their gradients, and it adds the corresponding joint chance constraints to JuMP models.
 It uses two methods: Quasi-Monte Carlo (QMC), based on the A. Genz algorithm and implemented in the MvNormalCDF.jl package, and Spherical-Radial Decomposition (SRD). Both methods support efficient evaluation of multivariate probability functions and their gradients. 
