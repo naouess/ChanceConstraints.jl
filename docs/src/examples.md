@@ -4,9 +4,9 @@ This page shows `ChanceConstraints.jl` in use, from minimal examples to a full c
 
 | Example | What it shows | Files |
 |---|---|---|
-| [Simple Example](#Simple-example) | Minimal setup and solve | [`SimpleExample.jl`](https://github.com/naouess/ChanceConstraints/blob/main/examples/SimpleExample.jl) |
-| [Reservoir problem](#Reservoir-problem-example) | Solve a simple reservoir problem formulation (both with joint and individual chance constraints) | [`ReservoirExample.jl`](https://github.com/naouess/ChanceConstraints/blob/main/examples/ReservoirExample.jl) and [`ReservoirExampleICC.jl`](https://github.com/naouess/ChanceConstraints/blob/main/examples/ReservoirExampleICC.jl) |
-| [Financial portfolio optimization](#Financial-portfolio-example) | Full comparison between deterministic vs. individual vs. joint chance constraints on a realistic problem | [`FinancialPortfolio/`](https://github.com/naouess/ChanceConstraints/blob/main/examples/FinancialPortfolio) |
+| [Simple Example](#Simple-example) | Minimal setup and solve | [`SimpleExample.jl`](https://github.com/naouess/ChanceConstraints.jl/blob/main/examples/SimpleExample.jl) |
+| [Reservoir problem](#Reservoir-problem-example) | Solve a simple reservoir problem formulation (both with joint and individual chance constraints) | [`ReservoirExample.jl`](https://github.com/naouess/ChanceConstraints.jl/blob/main/examples/ReservoirExample.jl) and [`ReservoirExampleICC.jl`](https://github.com/naouess/ChanceConstraints.jl/blob/main/examples/ReservoirExampleICC.jl) |
+| [Financial portfolio optimization](#Financial-portfolio-example) | Full comparison between deterministic vs. individual vs. joint chance constraints on a realistic problem | [`FinancialPortfolio/`](https://github.com/naouess/ChanceConstraints.jl/blob/main/examples/FinancialPortfolio) |
 
 The following sections are structured as follows:
 ```@contents
@@ -169,7 +169,7 @@ objective_value(model)
 
 **Checking the joint probability.** Reuse the independent Monte Carlo check on the individual-chance constraints solution $x_\text{ind}$. Each period satisfies its own constraint with probability $p = 0.9$, but the probability that *all* periods are satisfied *jointly* is lower than $p$ and equal to $p_\text{ind} ≈ 0.8$. That gap is what the joint formulation closes.
 
-The full script for the implementation of the reservoir problem with individual chance constraints, both in the one-sided and two-sided case can be found in [ReservoirExampleICC](https://github.com/naouess/ChanceConstraints/blob/main/examples/ReservoirExampleICC.jl).
+The full script for the implementation of the reservoir problem with individual chance constraints, both in the one-sided and two-sided case can be found in [ReservoirExampleICC](https://github.com/naouess/ChanceConstraints.jl/blob/main/examples/ReservoirExampleICC.jl).
 
 ## Financial portfolio example
 
@@ -236,7 +236,7 @@ Qualitatively, we expect that:
 ### File structure
 
 You can access the files here: \
-[Financial portfolio optimization](https://github.com/naouess/ChanceConstraints/blob/main/examples/FinancialPortfolio)
+[Financial portfolio optimization](https://github.com/naouess/ChanceConstraints.jl/blob/main/examples/FinancialPortfolio)
 
 The files are structured as follows:
 
