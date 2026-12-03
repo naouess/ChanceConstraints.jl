@@ -122,7 +122,7 @@ To add packages, press `]` in the Julia REPL to enter the package manager:
 
 ```julia
 pkg> add JuMP Ipopt
-pkg> add https://github.com/you/ChanceConstraints.jl 
+pkg> add ChanceConstraints
 ```
 
 Useful starting points are the
