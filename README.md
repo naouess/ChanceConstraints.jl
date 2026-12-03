@@ -11,7 +11,7 @@ Additionally, the library integrates with JuMP, enabling the formulation of stoc
 ## Documentation
 
 The documentation is available at
-[ChanceConstraints.jl – Documentation](https://naouess.github.io/ChanceConstraints/dev/).
+[ChanceConstraints.jl – Documentation](https://naouess.github.io/ChanceConstraints.jl/dev/).
 
 Here is a first model to get started. The goal is to find the cheapest $x$ such that $\mathbb{P}(\zeta \le h(x)) \ge 0.9$, where $\zeta = A\xi \sim \mathcal{N}(\mu, \Sigma)$. Here $A = I$, so $\zeta = \xi$, and $h(x) = x$:
 
