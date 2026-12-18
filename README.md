@@ -1,7 +1,7 @@
 # Chance Constraints
 
 [![Build Status](https://github.com/naouess/ChanceConstraints.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/naouess/ChanceConstraints.jl/actions/workflows/CI.yml?query=branch%3Amain)
-[![Coverage](https://codecov.io/gh/naouess/ChanceConstraints/branch/main/graph/badge.svg)](https://codecov.io/gh/naouess/ChanceConstraints)
+[![Coverage](https://codecov.io/gh/naouess/ChanceConstraints.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/naouess/ChanceConstraints.jl)
 
 This library computes joint Gaussian probability functions $\mathbb{P}(A\xi \le h(x))$ and their gradients, and it adds the corresponding joint chance constraints to JuMP models.
 It uses two methods: Quasi-Monte Carlo (QMC), based on the A. Genz algorithm and implemented in the MvNormalCDF.jl package, and Spherical-Radial Decomposition (SRD). Both methods support efficient evaluation of multivariate probability functions and their gradients. 
@@ -11,7 +11,7 @@ Additionally, the library integrates with JuMP, enabling the formulation of stoc
 ## Documentation
 
 The documentation is available at
-[ChanceConstraints.jl – Documentation](https://naouess.github.io/ChanceConstraints/dev/).
+[ChanceConstraints.jl – Documentation](https://naouess.github.io/ChanceConstraints.jl/dev/).
 
 Here is a first model to get started. The goal is to find the cheapest $x$ such that $\mathbb{P}(\zeta \le h(x)) \ge 0.9$, where $\zeta = A\xi \sim \mathcal{N}(\mu, \Sigma)$. Here $A = I$, so $\zeta = \xi$, and $h(x) = x$:
 

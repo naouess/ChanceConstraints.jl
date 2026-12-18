@@ -3,3 +3,4 @@
 *.jl.mem
 temp/*
 Manifest.toml
+docs/build/*
