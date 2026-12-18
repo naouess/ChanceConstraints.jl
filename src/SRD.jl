@@ -34,6 +34,13 @@ function ProbFunction(h, SampleOnSphere, mu)
 
     y = h .- mu
 
+    # TODO add this instead of the error below?
+    # if any(y .<= 1e-10)
+    #     @warn "h - mu is not strictly positive; evaluating at the boundary " *
+    #           "h = mu + 1e-10 instead." maxlog = 1 
+    #     y = max.(y, 1e-10)
+    # end  
+
     if any(y .<= 1e-10) 
         error(
             "ProbFunction(): h - mu must be strictly positive " *

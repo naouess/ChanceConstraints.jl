@@ -1,5 +1,5 @@
 using Ipopt, LinearAlgebra, Distributions, Statistics, Random, Printf, Plots
-using Main.ChanceConstraints          
+using ChanceConstraints          
 
 include("data.jl")
 include("models.jl")

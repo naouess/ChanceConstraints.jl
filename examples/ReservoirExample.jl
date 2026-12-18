@@ -1,4 +1,4 @@
-using Main.ChanceConstraints, Ipopt
+using ChanceConstraints, Ipopt
 
 # Hydropower reservoir over T periods. With cumulative inflow ξ ~ N(μ, Σ) and
 # release x_t, the water level is   level_t = l_0 + ξ_t - (x_1 + … + x_t).

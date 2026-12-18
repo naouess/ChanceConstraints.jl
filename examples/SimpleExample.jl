@@ -1,4 +1,4 @@
-using Main.ChanceConstraints, Ipopt
+using ChanceConstraints, Ipopt
 
 # Find the cheapest x such that P(ξ ≤ x) ≥ p, where ξ ~ N(μ, Σ)
 μ = [5.0, 2.0, 4.0, 3.0]
